@@ -1,0 +1,7 @@
+C:\Users\Asus\OneDrive\Desktop\c#\Area_n_perimeter_rectangular.cs\Area_n_perimeter_rectangular.cs\bin\Debug\Area_n_perimeter_rectangular.cs.exe.config
+C:\Users\Asus\OneDrive\Desktop\c#\Area_n_perimeter_rectangular.cs\Area_n_perimeter_rectangular.cs\bin\Debug\Area_n_perimeter_rectangular.cs.exe
+C:\Users\Asus\OneDrive\Desktop\c#\Area_n_perimeter_rectangular.cs\Area_n_perimeter_rectangular.cs\bin\Debug\Area_n_perimeter_rectangular.cs.pdb
+C:\Users\Asus\OneDrive\Desktop\c#\Area_n_perimeter_rectangular.cs\Area_n_perimeter_rectangular.cs\obj\Debug\Area_n_perimeter_rectangular.cs.csproj.AssemblyReference.cache
+C:\Users\Asus\OneDrive\Desktop\c#\Area_n_perimeter_rectangular.cs\Area_n_perimeter_rectangular.cs\obj\Debug\Area_n_perimeter_rectangular.cs.csproj.CoreCompileInputs.cache
+C:\Users\Asus\OneDrive\Desktop\c#\Area_n_perimeter_rectangular.cs\Area_n_perimeter_rectangular.cs\obj\Debug\Area_n_perimeter_rectangular.cs.exe
+C:\Users\Asus\OneDrive\Desktop\c#\Area_n_perimeter_rectangular.cs\Area_n_perimeter_rectangular.cs\obj\Debug\Area_n_perimeter_rectangular.cs.pdb
